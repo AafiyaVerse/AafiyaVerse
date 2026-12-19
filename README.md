@@ -1,12 +1,12 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=FF69B4,EF93C4,F8BBD0,9B5DE5,00BBF9&height=240&section=header&text=Hey%20there%2C%20I'm%20Aafiya%20%F0%9F%91%8B&fontSize=48&fontColor=FFFFFF&animation=twinkling&fontAlignY=40&desc=MCA%20Student%20%7C%20Aspiring%20Software%20Developer&descAlignY=62&descSize=20&descAlign=50" />
-  <img alt="Animated header banner" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=FF69B4,EF93C4,F8BBD0,9B5DE5,00BBF9&height=240&section=header&text=Hey%20there%2C%20I'm%20Aafiya%20%F0%9F%91%8B&fontSize=48&fontColor=FFFFFF&animation=twinkling&fontAlignY=40&desc=MCA%20Student%20%7C%20Aspiring%20Software%20Developer&descAlignY=62&descSize=20&descAlign=50" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=FF69B4,EF93C4,F8BBD0,9B5DE5,00BBF9&height=240&section=header&text=Hey%20there%2C%20I'm%20Aafiya%20%F0%9F%91%8B&fontSize=52&fontColor=FFFFFF&fontFamily=Pacifico&animation=twinkling&fontAlignY=40&desc=MCA%20Student%20%7C%20Aspiring%20Software%20Developer&descAlignY=62&descSize=20&descAlign=50" />
+  <img alt="Animated header banner" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=FF69B4,EF93C4,F8BBD0,9B5DE5,00BBF9&height=240&section=header&text=Hey%20there%2C%20I'm%20Aafiya%20%F0%9F%91%8B&fontSize=52&fontColor=FFFFFF&fontFamily=Pacifico&animation=twinkling&fontAlignY=40&desc=MCA%20Student%20%7C%20Aspiring%20Software%20Developer&descAlignY=62&descSize=20&descAlign=50" />
 </picture>
 
 <a href="https://github.com/AafiyaVerse">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=900&color=FF69B4&background=00000000&center=true&vCenter=true&multiline=true&width=700&height=90&lines=%E2%9C%A8+MCA+Student+%E2%9C%A8;%F0%9F%93%B1+Building+Apps+with+Flutter+%26+Firebase;%E2%98%95+Learning+Python+%26+Machine+Learning;%F0%9F%8C%B8+Tirunelveli%2C+Tamil+Nadu" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=28&duration=3000&pause=900&color=FF69B4&background=00000000&center=true&vCenter=true&multiline=true&width=700&height=90&lines=%E2%9C%A8+MCA+Student+%E2%9C%A8;%F0%9F%93%B1+Building+Apps+with+Flutter+%26+Firebase;%E2%98%95+Learning+Python+%26+Machine+Learning;%F0%9F%8C%B8+Tirunelveli%2C+Tamil+Nadu" alt="Typing animation" />
 </a>
 
 <br/>
@@ -22,10 +22,10 @@
 <br/>
 
 <div align="center">
-
-<h2>🌸 About Me 🌸</h2>
-
+<img alt="About Me" width="620" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=FF69B4,9B5DE5&height=70&width=620&section=header&text=About%20Me%20%F0%9F%8C%B8&fontSize=34&fontColor=FFFFFF&fontFamily=Righteous&animation=fadeIn" />
 </div>
+
+<br/>
 
 <table align="center" width="100%">
   <tr>
@@ -50,8 +50,9 @@
 <br/>
 
 <div align="center">
+<img alt="Tech Arsenal" width="620" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=00BBF9,9B5DE5&height=70&width=620&section=header&text=Tech%20Arsenal%20%E2%9A%A1&fontSize=34&fontColor=FFFFFF&fontFamily=Bungee&animation=fadeIn" />
 
-<h2>⚡ Tech Arsenal ⚡</h2>
+<br/><br/>
 
 <img src="https://skillicons.dev/icons?i=java,python,php,dart,flutter,androidstudio,firebase,mysql,html,css,vscode,github,git&theme=light" alt="Tech stack" />
 
@@ -70,8 +71,9 @@
 <br/>
 
 <div align="center">
+<img alt="GitHub Stats" width="620" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=F8BBD0,FF69B4&height=70&width=620&section=header&text=GitHub%20Stats%20%F0%9F%93%8A&fontSize=34&fontColor=FFFFFF&fontFamily=Pacifico&animation=fadeIn" />
 
-<h2>📊 GitHub Stats & Top Languages 📊</h2>
+<br/><br/>
 
 <img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=AafiyaVerse&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=FFF0F6,FFFFFF&title_color=FF69B4&icon_color=9B5DE5&text_color=444444&ring_color=FF69B4" />
 <img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AafiyaVerse&layout=compact&hide_border=true&langs_count=8&bg_color=FFF0F6,FFFFFF&title_color=FF69B4&text_color=444444" />
@@ -81,28 +83,31 @@
 <br/>
 
 <div align="center">
+<img alt="Streak and Activity" width="620" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=9B5DE5,00BBF9&height=70&width=620&section=header&text=Streak%20%26%20Activity%20%F0%9F%94%A5&fontSize=34&fontColor=FFFFFF&fontFamily=Righteous&animation=fadeIn" />
 
-<h2>🔥 Streak & Activity 🔥</h2>
+<br/><br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=AafiyaVerse&theme=default&background=FFF0F6&border=F8BBD0&ring=FF69B4&fire=9B5DE5&currStreakLabel=FF69B4&sideLabels=444444&dates=EF93C4&hide_border=false" alt="GitHub streak" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AafiyaVerse&bg_color=FFF0F6&color=444444&line=FF69B4&point=9B5DE5&area=true&area_color=F8BBD0&hide_border=true" alt="Activity graph" />
+<img src="https://ghchart.rshah.org/FF69B4/AafiyaVerse" alt="Contribution activity graph" />
 
 </div>
 
 <br/>
 
 <div align="center">
-
-<h2>🐍 Contribution Snake 🐍</h2>
+<img alt="Contribution Snake" width="620" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=EF93C4,9B5DE5&height=70&width=620&section=header&text=Contribution%20Snake%20%F0%9F%90%8D&fontSize=34&fontColor=FFFFFF&fontFamily=Pacifico&animation=fadeIn" />
 
 <!--
   The snake below is generated automatically by a GitHub Action (Platane/snk).
   Workflow file: .github/workflows/snake.yml
-  It runs daily, builds the SVG on the "output" branch, and updates this image.
+  It runs every 12 hours and publishes the SVG to the "output" branch.
+  The image appears only after the workflow has run once.
 -->
+
+<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AafiyaVerse/AafiyaVerse/output/github-contribution-grid-snake-dark.svg" />
@@ -114,8 +119,9 @@
 <br/>
 
 <div align="center">
+<img alt="Let's Connect" width="620" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=FF69B4,00BBF9&height=70&width=620&section=header&text=Let's%20Connect%20%F0%9F%92%8C&fontSize=34&fontColor=FFFFFF&fontFamily=Righteous&animation=fadeIn" />
 
-<h2>💌 Let's Connect 💌</h2>
+<br/><br/>
 
 <a href="https://www.linkedin.com/in/aafiya-zulaigal-975566456"><img src="https://img.shields.io/badge/LinkedIn-Connect-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=9B5DE5" alt="LinkedIn" /></a>
 <a href="mailto:jiyaa1553@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-FF69B4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=9B5DE5" alt="Email" /></a>
